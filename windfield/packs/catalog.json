@@ -1,0 +1,64 @@
+{
+ "beta_models_note": "Windfield models every signed-in account sees during the beta (as well as its own orders)",
+ "beta_models": [
+  "d49152429807"
+ ],
+ "levels": [
+  "free",
+  "venue",
+  "expedition"
+ ],
+ "home": {
+  "name": "Hobart",
+  "lon": 147.345,
+  "lat": -42.886
+ },
+ "packs": [
+  {
+   "id": "storm-bay",
+   "name": "South-east Tasmania tides (Storm Bay model)",
+   "level": "venue",
+   "region": "hobart-reach",
+   "kind": "tides-detail",
+   "file": "packs/storm-bay/tides.json",
+   "bytes": 1461597,
+   "bbox": [
+    146.6287,
+    -43.8564,
+    148.2019,
+    -42.7237
+   ],
+   "tide_station": "Sullivans Cove",
+   "about": "Surface currents from a year of the CSIRO Storm Bay model (TASSE) over its whole area: the Derwent, the Channel, Storm Bay, Frederick Henry and Norfolk Bays and out to the Tasman Peninsula. Cells 150 m in the rivers to 450 m offshore, plus the Hobart tide. Comes with the Hobart reach venue.",
+   "credit": "Currents: CSIRO TASSE Storm Bay model (CC BY 4.0)."
+  },
+  {
+   "id": "tasmania",
+   "name": "Tasmania & Bass Strait tides",
+   "level": "free",
+   "kind": "tides-state",
+   "file": "packs/tasmania/tides.json",
+   "bytes": 1233087,
+   "bbox": [
+    142.5,
+    -44.6,
+    150.5,
+    -38.3
+   ],
+   "about": "Tidal currents from the CSIRO national tidal model (AUSTEn), cells about 2 km across.",
+   "credit": "Tides: CSIRO AUSTEn national tidal model (Griffin, Herzfeld & Hemer), CC BY-SA 4.0."
+  }
+ ],
+ "retired_note": "19 Dec 2026: the Hobart reach venue (hobart-reach, the 50 m Derwent model) was taken out of the app: one SE Tasmania 100 m model across the whole area. Its pack files are kept on the site.",
+ "features_note": "Worldwide extras and the plan level that includes them (region pack = 'venue'); every account gets them during the beta",
+ "features": {
+  "waves": {
+   "level": "venue",
+   "name": "Waves (height, period, swell and wind waves)"
+  },
+  "currents": {
+   "level": "venue",
+   "name": "Ocean currents"
+  }
+ }
+}
