@@ -1,0 +1,93 @@
+{
+ "beta_models_note": "Windfield models every signed-in account sees during the beta (as well as its own orders)",
+ "beta_models": [
+  "d50457055327"
+ ],
+ "levels": [
+  "free",
+  "venue",
+  "expedition"
+ ],
+ "home": {
+  "name": "Hobart",
+  "lon": 147.345,
+  "lat": -42.886
+ },
+ "packs": [
+  {
+   "id": "storm-bay",
+   "name": "South-east Tasmania tides (Storm Bay model)",
+   "level": "venue",
+   "kind": "tides-detail",
+   "file": "packs/storm-bay/tides.json",
+   "bytes": 1461597,
+   "bbox": [
+    146.6287,
+    -43.8564,
+    148.2019,
+    -42.7237
+   ],
+   "tide_station": "Sullivans Cove",
+   "about": "Surface currents from a year of the CSIRO Storm Bay model (TASSE) over its whole area: the Derwent, the Channel, Storm Bay, Frederick Henry and Norfolk Bays and out to the Tasman Peninsula. Cells 150 m in the rivers to 450 m offshore, plus the Hobart tide. Comes with the Hobart reach venue.",
+   "credit": "Currents: CSIRO TASSE Storm Bay model (CC BY 4.0).",
+   "region": "hobart-reach"
+  },
+  {
+   "id": "tasmania",
+   "name": "Tasmania & Bass Strait tides",
+   "level": "free",
+   "kind": "tides-state",
+   "file": "packs/tasmania/tides.json",
+   "bytes": 1476716,
+   "bbox": [
+    142.5,
+    -44.6,
+    150.5,
+    -38.3
+   ],
+   "about": "Tidal currents and tide heights from the CSIRO national tidal model (AUSTEn), cells about 2 km across.",
+   "credit": "Tides: CSIRO AUSTEn national tidal model (Griffin, Herzfeld & Hemer), CC BY-SA 4.0."
+  }
+ ],
+ "retired_note": "19 Dec 2026: the Hobart reach venue (hobart-reach, the 50 m Derwent model) was taken out of the app: one SE Tasmania 100 m model across the whole area. Its pack files are kept on the site.",
+ "features_note": "Worldwide extras and the plan level that includes them (region pack = 'venue'); every account gets them during the beta",
+ "features": {
+  "waves": {
+   "level": "venue",
+   "name": "Waves (height, period, swell and wind waves)"
+  },
+  "currents": {
+   "level": "venue",
+   "name": "Ocean currents"
+  },
+  "places": {
+   "level": "venue",
+   "name": "Places (public moorings, anchorages, barways, marinas, jetties and ramps, bunkering, yacht and sailing clubs) and their notes"
+  }
+ },
+ "test_models_note": "Models shown only to the accounts listed (SHA-256 of the sign-in email, lower case) in place of the model they replace: for checking a model before it goes to everyone",
+ "test_models": [],
+ "retired_models_note": "Windfield models no longer shown in Nornir Sea to anyone, even accounts that ordered them (21 Dec 2026: everything before the new 54 km Hobart circle; they stay in Windfield)",
+ "retired_models": [
+  "d47457525781",
+  "d47466716979",
+  "d47474188245",
+  "d47479597500",
+  "d47484138829",
+  "d47621713305",
+  "d47632096449",
+  "d47639467176",
+  "d47642055713",
+  "d47713086011",
+  "d47736044225",
+  "d47758078600",
+  "d47758081856",
+  "d47764825221",
+  "d47764829280",
+  "d49082759329",
+  "d49152429807",
+  "d49737652273",
+  "d49737663268",
+  "d50457055328"
+ ]
+}
